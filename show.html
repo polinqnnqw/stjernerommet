@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="no"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Show | Stjernerommet Hamar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body data-page="show">
+<header class="top"><a href="index.html" class="logo">Stjernerommet</a>
+<button class="burger" aria-label="Meny">☰</button>
+<nav><a href="index.html" data-p="hjem">Hjem</a><a href="show.html" data-p="show">Show</a><a href="utstilling.html" data-p="utstilling">Utstilling</a><a href="besok.html" data-p="besok">Besøk oss</a><a href="show.html#billett" class="btn small">Kjøp billett</a></nav></header>
+<section class="wrap pt"><h1>Show og priser</h1><p class="lead">Alle show vises i kuppelsalen. Varighet 25–40 minutter. Passer fra 6 år.</p>
+<div id="shows" class="shows"></div></section>
+<section class="wrap" id="billett"><h2>Kjøp billett</h2>
+<div class="ticket"><label for="valg">Show</label><select id="valg"></select>
+<label for="dato">Dato</label><input type="date" id="dato"><label for="tid">Klokkeslett</label><select id="tid"></select>
+<div id="types"></div><label for="navn">Navn</label><input id="navn" autocomplete="name"><label for="epost">E-post</label><input id="epost" type="email" autocomplete="email">
+<div class="sum">Totalt: <b id="total">0 kr</b></div>
+<button class="btn" id="buy">Bestill billetter</button><p id="msg" class="msg" role="status"></p></div></section>
+<footer><div><b>Stjernerommet Hamar</b><p>Planetarium og romsenter for ungdom og familier.</p></div>
+<div><p>Strandgata 1, 2317 Hamar (fiktiv adresse)</p><p>post@stjernerommet.no</p></div>
+<p class="credit">Foto: NASA, ESA og ESO via Wikimedia Commons. Skoleprosjekt 2026. <a href="admin.html">Admin</a></p></footer>
+<script src="script.js"></script></body></html>

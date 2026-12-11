@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="no"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin | Stjernerommet Hamar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body data-page="admin">
+<header class="top"><a href="index.html" class="logo">Stjernerommet</a>
+<button class="burger" aria-label="Meny">☰</button>
+<nav><a href="index.html" data-p="hjem">Hjem</a><a href="show.html" data-p="show">Show</a><a href="utstilling.html" data-p="utstilling">Utstilling</a><a href="besok.html" data-p="besok">Besøk oss</a><a href="show.html#billett" class="btn small">Kjøp billett</a></nav></header>
+<section class="wrap pt admin"><h1>Admin</h1>
+<form id="login"><p class="lead">Logg inn for å se bestillinger.</p><label for="pw">Passord</label><input id="pw" type="password" autocomplete="current-password"><br><button class="btn">Logg inn</button><p id="lmsg" class="msg" role="status"></p></form>
+<div id="panel" class="hidden"><div id="stats" class="stats"></div>
+<div class="filters"><label>Show<select id="fshow"></select></label><label>Dato<input id="fdato" type="date"></label><label>Søk navn eller e-post<input id="fsok"></label>
+<button class="btn ghost small" id="nullstill" type="button" style="color:var(--gull)!important;margin-bottom:18px">Nullstill filter</button></div>
+<div class="tbl"><table><thead><tr><th>Registrert</th><th>Kunde</th><th>Show</th><th>Dato og tid</th><th>Billetter</th><th>Sum</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<p style="margin-top:24px"><button class="btn ghost" id="test" type="button">Legg inn testbestillinger</button> <button class="btn ghost" id="logout" type="button">Logg ut</button></p></div></section>
+<footer><div><b>Stjernerommet Hamar</b><p>Planetarium og romsenter for ungdom og familier.</p></div>
+<div><p>Strandgata 1, 2317 Hamar </p><p>post@stjernerommet.no</p></div>
+<p class="credit">Foto: NASA, ESA og ESO via Wikimedia Commons. <a href="admin.html">Admin</a></p></footer>
+<script src="script.js"></script></body></html>
